@@ -1,0 +1,19 @@
+﻿  Übung 6.cpp
+E:\Desktop\Studium\A-Zweitstudium\1. Semester\Programmieren 1\Übungen\Übung 6\Übung 6\Übung 6\Übung 6.cpp(123,14): warning C4473: 'scanf_s' : not enough arguments passed for format string
+      E:\Desktop\Studium\A-Zweitstudium\1. Semester\Programmieren 1\Übungen\Übung 6\Übung 6\Übung 6\Übung 6.cpp(123,14):
+      placeholders and their parameters expect 2 variadic arguments, but 1 were provided
+      E:\Desktop\Studium\A-Zweitstudium\1. Semester\Programmieren 1\Übungen\Übung 6\Übung 6\Übung 6\Übung 6.cpp(123,14):
+      the missing variadic argument 2 is required by format string '%c'
+      E:\Desktop\Studium\A-Zweitstudium\1. Semester\Programmieren 1\Übungen\Übung 6\Übung 6\Übung 6\Übung 6.cpp(123,14):
+      this argument is used as a buffer size
+  
+E:\Desktop\Studium\A-Zweitstudium\1. Semester\Programmieren 1\Übungen\Übung 6\Übung 6\Übung 6\Übung 6.cpp(140,14): warning C4473: 'scanf_s' : not enough arguments passed for format string
+      E:\Desktop\Studium\A-Zweitstudium\1. Semester\Programmieren 1\Übungen\Übung 6\Übung 6\Übung 6\Übung 6.cpp(140,14):
+      placeholders and their parameters expect 2 variadic arguments, but 1 were provided
+      E:\Desktop\Studium\A-Zweitstudium\1. Semester\Programmieren 1\Übungen\Übung 6\Übung 6\Übung 6\Übung 6.cpp(140,14):
+      the missing variadic argument 2 is required by format string '%c'
+      E:\Desktop\Studium\A-Zweitstudium\1. Semester\Programmieren 1\Übungen\Übung 6\Übung 6\Übung 6\Übung 6.cpp(140,14):
+      this argument is used as a buffer size
+  
+E:\Desktop\Studium\A-Zweitstudium\1. Semester\Programmieren 1\Übungen\Übung 6\Übung 6\Übung 6\Übung 6.cpp(216,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Übung 6.vcxproj -> E:\Desktop\Studium\A-Zweitstudium\1. Semester\Programmieren 1\Übungen\Übung 6\Übung 6\x64\Debug\Übung 6.exe
